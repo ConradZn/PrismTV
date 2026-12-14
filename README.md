@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon-1024.png" width="112" height="112" alt="PrismTV icon" />
+  <img src="assets/icon-1024.png?v=7" width="112" height="112" alt="PrismTV icon" />
 </p>
 
 <h1 align="center">PrismTV</h1>
